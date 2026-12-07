@@ -81,7 +81,6 @@ Server: Hi!
 Client: How are you?
 Server: I'm good, how about you?
 Client: That's nice! How's your day going?
-Server:
 ```
 
 ## 8. How the Connection Works
